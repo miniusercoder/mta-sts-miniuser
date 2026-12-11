@@ -1,4 +1,4 @@
 version: STSv1
-mode: enforce
+mode: testing
 mx: mailserver.purelymail.com
-max_age: 604800
+max_age: 86400
